@@ -1,3 +1,5 @@
+
+
 ### AI-TEAs
 
 # Automated Techno-Economic Analysis (TEA) using Manufacturing MarkUp Language (MaML)
@@ -29,7 +31,7 @@ Before running the repository's demo code, do the following:
 - Sign up for an [OpenAI API key](https://platform.openai.com/)
 - Create a `.env` file in the root of this repository, with the env variable and secret `OPENAI_API_KEY=abcdef`
 
-To evaluate some sample paper text, generate related MaMLs, and simulate TEAs, run at the roof: `python demo.py`
+To evaluate some sample paper text, generate related MaMLs, and simulate TEAs, run at the root: `python demo.py`
 
 
 ## Explore: Generating MaMLs
